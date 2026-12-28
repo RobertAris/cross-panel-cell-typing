@@ -1,0 +1,23 @@
+# Only the distribution belongs here. Add new source files by name.
+*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/requirements.txt
+!/synthetic_example.py
+
+!/cross_panel_cell_typing/
+!/cross_panel_cell_typing/__init__.py
+!/cross_panel_cell_typing/model.py
+!/tests/
+!/tests/test_model.py
+
+!/results/
+!/results/README.md
+!/results/human-macula.csv
+!/results/mouse-xenium.csv
+!/results/compare.py
+
+!/report/
+!/report/retinal-cell-typing.pdf
+!/report/build_report.py

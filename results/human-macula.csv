@@ -1,0 +1,70 @@
+donor,input_cells,eligible_cells,balanced_classes,method,reference_setting,overall_percent,balanced_percent,extra_only_cells
+1,13533,12839,8,Counts-and-depth,labelled imaging reference and unlabelled target,72.6225,70.6831,641
+1,13533,12839,8,Shared-gene teacher,"imaging reference, shared genes",64.9505,61.5658,641
+1,13533,12839,8,Atlas-assisted fusion,joint inputs,72.5913,70.5963,641
+1,13533,12839,8,TACCO,"imaging reference, shared genes",61.6169,61.6027,641
+1,13533,12839,8,TACCO,"RNA atlas, all panel genes",67.3884,71.5770,641
+1,13533,12839,8,CellTypist,"imaging reference, shared genes",60.1449,54.6971,641
+1,13533,12839,8,CellTypist,"RNA atlas, all panel genes",55.4327,61.2504,641
+1,13533,12839,8,CellTypist,joint inputs,53.1506,45.4020,641
+1,13533,12839,8,InSituType,"imaging reference, shared genes",62.2089,58.9267,641
+1,13533,12839,8,InSituType,"RNA atlas, all panel genes",71.5944,73.1528,641
+1,13533,12839,8,scANVI,"imaging reference, shared genes",63.0189,65.6432,641
+1,13533,12839,8,scANVI,"RNA atlas, all panel genes",62.4348,70.3082,641
+1,13533,12839,8,Seurat,joint inputs,64.1639,59.6880,641
+1,13533,12839,8,StabMap,joint inputs,62.5360,58.9188,641
+1,13533,12839,8,SingleR,"imaging reference, shared genes",46.6937,51.9024,641
+1,13533,12839,8,SingleR,"RNA atlas, all panel genes",60.1838,64.5354,641
+1,13533,12839,8,Seurat,"imaging reference, shared genes",56.7256,51.1505,641
+1,13533,12839,8,Seurat,"RNA atlas, all panel genes",55.4171,61.6898,641
+1,13533,12839,8,RCTD,"RNA atlas, all panel genes",36.0386,39.5090,641
+1,13533,12839,8,Tangram,"RNA atlas, all panel genes",54.9186,61.4156,641
+2,14281,13393,8,Counts-and-depth,labelled imaging reference and unlabelled target,79.5042,68.1888,2483
+2,14281,13393,8,Shared-gene teacher,"imaging reference, shared genes",58.7919,55.4839,2483
+2,14281,13393,8,Atlas-assisted fusion,joint inputs,79.5938,68.5628,2483
+2,14281,13393,8,TACCO,"imaging reference, shared genes",54.0581,61.0013,2483
+2,14281,13393,8,TACCO,"RNA atlas, all panel genes",58.9860,68.0009,2483
+2,14281,13393,8,CellTypist,"imaging reference, shared genes",58.5754,54.3463,2483
+2,14281,13393,8,CellTypist,"RNA atlas, all panel genes",71.1267,56.8092,2483
+2,14281,13393,8,CellTypist,joint inputs,55.5738,37.0183,2483
+2,14281,13393,8,InSituType,"imaging reference, shared genes",59.6506,55.8234,2483
+2,14281,13393,8,InSituType,"RNA atlas, all panel genes",69.0510,72.4025,2483
+2,14281,13393,8,scANVI,"imaging reference, shared genes",55.2751,61.4750,2483
+2,14281,13393,8,scANVI,"RNA atlas, all panel genes",74.2925,68.9480,2483
+2,14281,13393,8,Seurat,joint inputs,75.8755,57.5219,2483
+2,14281,13393,8,StabMap,joint inputs,60.8975,61.7366,2483
+2,14281,13393,8,SingleR,"imaging reference, shared genes",42.5222,53.8455,2483
+2,14281,13393,8,SingleR,"RNA atlas, all panel genes",73.3443,64.0009,2483
+2,14281,13393,8,Seurat,"imaging reference, shared genes",55.1706,50.0629,2483
+2,14281,13393,8,Seurat,"RNA atlas, all panel genes",72.6051,58.7743,2483
+2,14281,13393,8,RCTD,"RNA atlas, all panel genes",32.3378,37.5292,2483
+2,14281,13393,8,Tangram,"RNA atlas, all panel genes",45.7851,59.8706,2483
+3,12908,12645,8,Counts-and-depth,labelled imaging reference and unlabelled target,83.5745,77.7139,1665
+3,12908,12645,8,Shared-gene teacher,"imaging reference, shared genes",66.7537,67.6522,1665
+3,12908,12645,8,Atlas-assisted fusion,joint inputs,83.7643,78.1540,1665
+3,12908,12645,8,TACCO,"imaging reference, shared genes",63.1159,69.3626,1665
+3,12908,12645,8,TACCO,"RNA atlas, all panel genes",76.4966,77.8878,1665
+3,12908,12645,8,CellTypist,"imaging reference, shared genes",62.6255,57.6680,1665
+3,12908,12645,8,CellTypist,"RNA atlas, all panel genes",74.3456,66.8640,1665
+3,12908,12645,8,CellTypist,joint inputs,57.9992,41.4737,1665
+3,12908,12645,8,InSituType,"imaging reference, shared genes",65.6544,67.8918,1665
+3,12908,12645,8,InSituType,"RNA atlas, all panel genes",80.5457,80.6524,1665
+3,12908,12645,8,scANVI,"imaging reference, shared genes",60.8225,68.7763,1665
+3,12908,12645,8,scANVI,"RNA atlas, all panel genes",79.8735,76.5856,1665
+3,12908,12645,8,Seurat,joint inputs,77.9518,63.6197,1665
+3,12908,12645,8,StabMap,joint inputs,75.3974,68.7923,1665
+3,12908,12645,8,SingleR,"imaging reference, shared genes",49.3871,57.2116,1665
+3,12908,12645,8,SingleR,"RNA atlas, all panel genes",76.4729,71.9185,1665
+3,12908,12645,8,Seurat,"imaging reference, shared genes",60.3084,53.7750,1665
+3,12908,12645,8,Seurat,"RNA atlas, all panel genes",74.6066,65.2515,1665
+3,12908,12645,8,RCTD,"RNA atlas, all panel genes",49.2843,47.8941,1665
+3,12908,12645,8,Tangram,"RNA atlas, all panel genes",56.4492,66.4691,1665
+1,13533,12839,8,Spatial-ID,"labelled imaging reference, target counts and positions",63.2214,55.2697,641
+2,14281,13393,8,Spatial-ID,"labelled imaging reference, target counts and positions",76.1517,50.9643,2483
+3,12908,12645,8,Spatial-ID,"labelled imaging reference, target counts and positions",78.3155,55.8248,1665
+1,13533,12839,8,STAMapper,"imaging reference, shared genes",59.9424,56.5750,641
+2,14281,13393,8,STAMapper,"imaging reference, shared genes",56.5071,57.0647,2483
+3,12908,12645,8,STAMapper,"imaging reference, shared genes",62.8391,64.4414,1665
+1,13533,12839,8,STAMapper,"RNA atlas, all panel genes",60.5187,67.0123,641
+2,14281,13393,8,STAMapper,"RNA atlas, all panel genes",68.8793,67.7354,2483
+3,12908,12645,8,STAMapper,"RNA atlas, all panel genes",73.2463,73.3201,1665
